@@ -1,0 +1,6 @@
+{
+  "name": "Knowledge Academy",
+  "description": "Full-featured Online University LMS with course learning, quizzes, e-book library, AI study assistant, certificates, and subscription management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
